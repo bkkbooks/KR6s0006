@@ -1,0 +1,1694 @@
+canonical_identifier: bkk:krp/KR6s0006/v1
+canonical_location: https://kanripo.org/bkk/KR6s0006/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 大藏一覽
+  identifiers:
+    alt_id:
+    - J21nB109
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/J/J21/J21nB109.xml
+    old_id: J21nB109
+  edition:
+    short: bkk
+editions:
+- short: 嘉興
+  label: 嘉興
+  source_xml_id: wit.orig
+- short: 嘉興-CB
+  label: 嘉興-CB
+  source_xml_id: wit2
+- short: J
+assets:
+  parts:
+  - {seq: 0, filename: KR6s0006_000.yaml, hash: 'sha256:8c3b200c8791dd21b2d8263e15622d92369260dcdb559baf6820ea137cf68e6a'}
+  - {seq: 1, filename: KR6s0006_001.yaml, hash: 'sha256:0968057a990935e030abf251adf81873795a5cc6cf7f1021872477913cdb47d3'}
+  - {seq: 2, filename: KR6s0006_002.yaml, hash: 'sha256:4dc29e42d86195ebd94532589e31568a511b402b221e679cc50aa5eaa7632766'}
+  - {seq: 3, filename: KR6s0006_003.yaml, hash: 'sha256:5db7e6a7941adfbf4ba2e2e27e0f517d891d66b7182dc7c6d981f991bcb5fb84'}
+  - {seq: 4, filename: KR6s0006_004.yaml, hash: 'sha256:82996be520f490e81c0238b724b0deb5e0a5712dd8500b4022b675d204ffcc10'}
+  - {seq: 5, filename: KR6s0006_005.yaml, hash: 'sha256:d22b0f75e4cf9cb1c90f11f8d35ded55579eada458f86afb057f932f1471a2eb'}
+  - {seq: 6, filename: KR6s0006_006.yaml, hash: 'sha256:67b6900a768b6314844560c7e8cc69950c4f69b53800846e2357c879f95d1b5d'}
+  - {seq: 7, filename: KR6s0006_007.yaml, hash: 'sha256:dab1a183850f6cc2cf806d8871f057c14fc61ab25dcb0ecbf88ef483a93f75e5'}
+  - {seq: 8, filename: KR6s0006_008.yaml, hash: 'sha256:d413ec05532ba0c25fa7b0cd4c841d9b3877cb80a750c98e8e165e40e8c17f50'}
+  - {seq: 9, filename: KR6s0006_009.yaml, hash: 'sha256:6d1919fba76ad5408eec070f7d93878d9a6118012f3d132872f56e618dfa2a0c'}
+  - {seq: 10, filename: KR6s0006_010.yaml, hash: 'sha256:39edca84661e19f96c8e61ce9a6bd1ec8aeb6b65fc6a98aa5181451e1c8c5a45'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6s0006_000.markers.yaml, hash: 'sha256:acd12dec52f273167086d30445cca3971d5e9511636608fba00e8d26ca445be1'}
+  - {seq: 1, role: markers, filename: assets/KR6s0006_001.markers.yaml, hash: 'sha256:2f199a792970d51eec2a4d7fb0458396e70a85870f4e00612eb9b947547d1b7f'}
+  - {seq: 2, role: markers, filename: assets/KR6s0006_002.markers.yaml, hash: 'sha256:19bc4a7e147815629a2d4149b969060eec8d8c628106f08dc552308839f287a5'}
+  - {seq: 3, role: markers, filename: assets/KR6s0006_003.markers.yaml, hash: 'sha256:7002e8509cff7b5fdaad727accd39cc4cdf851558725b893f59728d7bda2c4fb'}
+  - {seq: 4, role: markers, filename: assets/KR6s0006_004.markers.yaml, hash: 'sha256:10503be85e0ed95e1bc2599379e37355948267de7dfd0fe516d27cd7817332d9'}
+  - {seq: 5, role: markers, filename: assets/KR6s0006_005.markers.yaml, hash: 'sha256:516ac0e811083035135fed3566918c476a86ec7a28a0e33664edd678d3a6b45a'}
+  - {seq: 6, role: markers, filename: assets/KR6s0006_006.markers.yaml, hash: 'sha256:443feb50c9c919c1bf482e7890010e16a8485a6ceb312be4279cc100bcc2c593'}
+  - {seq: 7, role: markers, filename: assets/KR6s0006_007.markers.yaml, hash: 'sha256:ae251cc10d503fdc059eb3afccb7748a1a4102a1935669ba0734ef5f6abadca9'}
+  - {seq: 8, role: markers, filename: assets/KR6s0006_008.markers.yaml, hash: 'sha256:5ab57e2db28aa93e8d93f3c5e965a84e48936ab83f817c2e5d1821170fd3ed1a'}
+  - {seq: 9, role: markers, filename: assets/KR6s0006_009.markers.yaml, hash: 'sha256:d01265af096fea6b8b9057befb43ec3e2f358e788a8552dbdc93eea7dc3dca76'}
+  - {seq: 10, role: markers, filename: assets/KR6s0006_010.markers.yaml, hash: 'sha256:da0f0b41a59f012741ff3f3fbf70c26e987e9d25e924e515d2849af2536ade35'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR6s0006_J_000-mulu-1
+    span:
+    - front
+    - 0
+    - 0
+  label: 重刻大藏一覽序
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6s0006_J_000-mulu-2
+    span:
+    - front
+    - 717
+    - 717
+  label: 大藏一覽目錄
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6s0006_J_001-juan-start
+    span:
+    - body
+    - 0
+    - 22365
+  label: 大藏一覽第一卷
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6s0006_J_001-mulu-1
+    span:
+    - body
+    - 18
+    - 18
+  label: 第一門
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6s0006_J_001-mulu-2
+    span:
+    - body
+    - 33
+    - 33
+  label: 先王品
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6s0006_J_001-mulu-3
+    span:
+    - body
+    - 658
+    - 658
+  label: 因地品
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6s0006_J_001-mulu-4
+    span:
+    - body
+    - 2030
+    - 2030
+  label: 示生品
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6s0006_J_001-mulu-5
+    span:
+    - body
+    - 3267
+    - 3267
+  label: 出家品
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6s0006_J_001-mulu-6
+    span:
+    - body
+    - 5061
+    - 5061
+  label: 成道品
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6s0006_J_001-mulu-7
+    span:
+    - body
+    - 5735
+    - 5735
+  label: 度生品
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6s0006_J_001-mulu-8
+    span:
+    - body
+    - 8805
+    - 8805
+  label: 入滅品
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6s0006_J_001-mulu-9
+    span:
+    - body
+    - 9603
+    - 9603
+  label: 常住品
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6s0006_J_001-mulu-10
+    span:
+    - body
+    - 9846
+    - 9846
+  label: 第二門
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6s0006_J_001-mulu-11
+    span:
+    - body
+    - 9861
+    - 9861
+  label: 原道品
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6s0006_J_001-mulu-12
+    span:
+    - body
+    - 10182
+    - 10182
+  label: 教興品
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6s0006_J_001-mulu-13
+    span:
+    - body
+    - 10950
+    - 10950
+  label: 優劣品
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6s0006_J_001-mulu-14
+    span:
+    - body
+    - 11515
+    - 11515
+  label: 究竟品
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6s0006_J_001-mulu-15
+    span:
+    - body
+    - 12217
+    - 12217
+  label: 釋疑品
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6s0006_J_001-mulu-16
+    span:
+    - body
+    - 12546
+    - 12546
+  label: 證驗品
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6s0006_J_001-mulu-17
+    span:
+    - body
+    - 12941
+    - 12941
+  label: 第三門
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6s0006_J_001-mulu-18
+    span:
+    - body
+    - 12956
+    - 12956
+  label: 託胎品
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6s0006_J_001-mulu-19
+    span:
+    - body
+    - 17183
+    - 17183
+  label: 五蘊品
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6s0006_J_001-mulu-20
+    span:
+    - body
+    - 19601
+    - 19601
+  label: 煩惱品
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6s0006_J_002-juan-start
+    span:
+    - body
+    - 0
+    - 20132
+  label: 大藏一覽第二卷
+  type: juan
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6s0006_J_002-mulu-1
+    span:
+    - body
+    - 18
+    - 18
+  label: 第四門
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6s0006_J_002-mulu-2
+    span:
+    - body
+    - 37
+    - 37
+  label: 三歸品
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6s0006_J_002-mulu-3
+    span:
+    - body
+    - 766
+    - 766
+  label: 十善品
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6s0006_J_002-mulu-4
+    span:
+    - body
+    - 4044
+    - 4044
+  label: 布施品
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6s0006_J_003-juan-start
+    span:
+    - body
+    - 0
+    - 22172
+  label: 大藏一覽第三卷
+  type: juan
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6s0006_J_003-mulu-1
+    span:
+    - body
+    - 29
+    - 29
+  label: 持戒品
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6s0006_J_003-mulu-2
+    span:
+    - body
+    - 46
+    - 46
+  label: 受菩薩三聚威儀
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6s0006_J_003-mulu-3
+    span:
+    - body
+    - 53
+    - 53
+  label: 第一開導
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6s0006_J_003-mulu-4
+    span:
+    - body
+    - 183
+    - 183
+  label: 第二請師
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6s0006_J_003-mulu-5
+    span:
+    - body
+    - 334
+    - 334
+  label: 第三歸依三寶
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6s0006_J_003-mulu-6
+    span:
+    - body
+    - 429
+    - 429
+  label: 第四發十大願
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6s0006_J_003-mulu-7
+    span:
+    - body
+    - 634
+    - 634
+  label: 第五問七遮
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6s0006_J_003-mulu-8
+    span:
+    - body
+    - 731
+    - 731
+  label: 第六請十方三寶證戒
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6s0006_J_003-mulu-9
+    span:
+    - body
+    - 896
+    - 896
+  label: 第七懺悔
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6s0006_J_003-mulu-10
+    span:
+    - body
+    - 1019
+    - 1019
+  label: 第八四弘願
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6s0006_J_003-mulu-11
+    span:
+    - body
+    - 1054
+    - 1054
+  label: 第九羯磨
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6s0006_J_003-mulu-12
+    span:
+    - body
+    - 1164
+    - 1164
+  label: 第十受戒
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6s0006_J_003-mulu-13
+    span:
+    - body
+    - 1404
+    - 1404
+  label: 第十一讚戒
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6s0006_J_003-mulu-14
+    span:
+    - body
+    - 1500
+    - 1500
+  label: 第十二回向
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6s0006_J_003-mulu-15
+    span:
+    - body
+    - 1557
+    - 1557
+  label: 梵網十重
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6s0006_J_003-mulu-16
+    span:
+    - body
+    - 2444
+    - 2444
+  label: 四十八輕
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6s0006_J_003-mulu-17
+    span:
+    - body
+    - 2800
+    - 2800
+  label: 受五戒文
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6s0006_J_003-mulu-18
+    span:
+    - body
+    - 2951
+    - 2951
+  label: 受八戒文
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6s0006_J_003-mulu-19
+    span:
+    - body
+    - 3155
+    - 3155
+  label: 受十戒文
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6s0006_J_003-mulu-20
+    span:
+    - body
+    - 3446
+    - 3446
+  label: 其他
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6s0006_J_003-mulu-21
+    span:
+    - body
+    - 8804
+    - 8804
+  label: 忍辱品
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6s0006_J_003-mulu-22
+    span:
+    - body
+    - 10529
+    - 10529
+  label: 精進品
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6s0006_J_003-mulu-23
+    span:
+    - body
+    - 11931
+    - 11931
+  label: 禪定品
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6s0006_J_003-mulu-24
+    span:
+    - body
+    - 13872
+    - 13872
+  label: 般若品
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6s0006_J_004-juan-start
+    span:
+    - body
+    - 0
+    - 21837
+  label: 大藏一覽第四卷
+  type: juan
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6s0006_J_004-mulu-1
+    span:
+    - body
+    - 29
+    - 29
+  label: 方便品
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6s0006_J_004-mulu-2
+    span:
+    - body
+    - 5693
+    - 5693
+  label: 造像品
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6s0006_J_004-mulu-3
+    span:
+    - body
+    - 9387
+    - 9387
+  label: 事親品
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6s0006_J_004-mulu-4
+    span:
+    - body
+    - 13439
+    - 13439
+  label: 雜緣品
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6s0006_J_004-mulu-5
+    span:
+    - body
+    - 15007
+    - 15007
+  label: 十惡品
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6s0006_J_005-juan-start
+    span:
+    - body
+    - 0
+    - 19416
+  label: 大藏一覽卷第五
+  type: juan
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6s0006_J_005-mulu-1
+    span:
+    - body
+    - 29
+    - 29
+  label: 懺悔品
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6s0006_J_005-mulu-2
+    span:
+    - body
+    - 3264
+    - 3264
+  label: 臨終品
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6s0006_J_005-mulu-3
+    span:
+    - body
+    - 8528
+    - 8528
+  label: 報應品
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6s0006_J_006-juan-start
+    span:
+    - body
+    - 0
+    - 22489
+  label: 大藏一覽卷第六
+  type: juan
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6s0006_J_006-mulu-1
+    span:
+    - body
+    - 19
+    - 19
+  label: 第五門
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6s0006_J_006-mulu-2
+    span:
+    - body
+    - 38
+    - 38
+  label: 賢劫品
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6s0006_J_006-mulu-3
+    span:
+    - body
+    - 209
+    - 209
+  label: 諸天品
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6s0006_J_006-mulu-4
+    span:
+    - body
+    - 226
+    - 226
+  label: 一、二十八天
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6s0006_J_006-mulu-5
+    span:
+    - body
+    - 900
+    - 900
+  label: 二、自然化生
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6s0006_J_006-mulu-6
+    span:
+    - body
+    - 1228
+    - 1228
+  label: 三、正依二報
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6s0006_J_006-mulu-7
+    span:
+    - body
+    - 1820
+    - 1820
+  label: 四、花辨晝夜
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6s0006_J_006-mulu-8
+    span:
+    - body
+    - 2005
+    - 2005
+  label: 五、無色應有
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6s0006_J_006-mulu-9
+    span:
+    - body
+    - 2123
+    - 2123
+  label: 六、凡聖共居
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6s0006_J_006-mulu-10
+    span:
+    - body
+    - 2384
+    - 2384
+  label: 七、天鼓警覺
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6s0006_J_006-mulu-11
+    span:
+    - body
+    - 3007
+    - 3007
+  label: 八、五衰相現
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6s0006_J_006-mulu-12
+    span:
+    - body
+    - 3204
+    - 3204
+  label: 九、諸天退失
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6s0006_J_006-mulu-13
+    span:
+    - body
+    - 3723
+    - 3723
+  label: 十、日月因緣
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6s0006_J_006-mulu-14
+    span:
+    - body
+    - 4636
+    - 4636
+  label: 四洲品
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6s0006_J_006-mulu-15
+    span:
+    - body
+    - 4653
+    - 4653
+  label: 一、七種寶山
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6s0006_J_006-mulu-16
+    span:
+    - body
+    - 4904
+    - 4904
+  label: 二、三十重林
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6s0006_J_006-mulu-17
+    span:
+    - body
+    - 5318
+    - 5318
+  label: 三、海具八德
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6s0006_J_006-mulu-18
+    span:
+    - body
+    - 5630
+    - 5630
+  label: 四、世界成立
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6s0006_J_006-mulu-19
+    span:
+    - body
+    - 6595
+    - 6595
+  label: 五、四洲風物
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6s0006_J_006-mulu-20
+    span:
+    - body
+    - 7253
+    - 7253
+  label: 有情品
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6s0006_J_006-mulu-21
+    span:
+    - body
+    - 7270
+    - 7270
+  label: 一、始托四生
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6s0006_J_006-mulu-22
+    span:
+    - body
+    - 7661
+    - 7661
+  label: 二、終歸六道
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6s0006_J_006-mulu-23
+    span:
+    - body
+    - 9539
+    - 9539
+  label: 施食文
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6s0006_J_006-mulu-24
+    span:
+    - body
+    - 9950
+    - 9950
+  label: 其他
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6s0006_J_006-mulu-25
+    span:
+    - body
+    - 10919
+    - 10919
+  label: 地獄品
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6s0006_J_006-mulu-26
+    span:
+    - body
+    - 10940
+    - 10940
+  label: 一、八大地獄
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6s0006_J_006-mulu-27
+    span:
+    - body
+    - 12255
+    - 12255
+  label: 二、十次地獄
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6s0006_J_006-mulu-28
+    span:
+    - body
+    - 12863
+    - 12863
+  label: 三、孤獨地獄
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6s0006_J_006-mulu-29
+    span:
+    - body
+    - 13022
+    - 13022
+  label: 四、十習六交
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6s0006_J_006-mulu-30
+    span:
+    - body
+    - 14202
+    - 14202
+  label: 五、閻王業報
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6s0006_J_006-mulu-31
+    span:
+    - body
+    - 14374
+    - 14374
+  label: 六、地獄妄成
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6s0006_J_006-mulu-32
+    span:
+    - body
+    - 14890
+    - 14890
+  label: 七、二十五有
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6s0006_J_006-mulu-33
+    span:
+    - body
+    - 15345
+    - 15345
+  label: 八、十二類生
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6s0006_J_006-mulu-34
+    span:
+    - body
+    - 15506
+    - 15506
+  label: 九、當斷輪回
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6s0006_J_006-mulu-35
+    span:
+    - body
+    - 15847
+    - 15847
+  label: 三災品
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6s0006_J_006-mulu-36
+    span:
+    - body
+    - 15868
+    - 15868
+  label: 一、小三災劫
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6s0006_J_006-mulu-37
+    span:
+    - body
+    - 16696
+    - 16696
+  label: 二、大三災劫
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6s0006_J_006-mulu-38
+    span:
+    - body
+    - 16969
+    - 16969
+  label: 三、內感外災
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6s0006_J_006-mulu-39
+    span:
+    - body
+    - 17100
+    - 17100
+  label: 四、戒施可免
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6s0006_J_006-mulu-40
+    span:
+    - body
+    - 17190
+    - 17190
+  label: 劫量品
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6s0006_J_006-mulu-41
+    span:
+    - body
+    - 17211
+    - 17211
+  label: 一、大小劫量
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6s0006_J_006-mulu-42
+    span:
+    - body
+    - 18684
+    - 18684
+  label: 二、時分延促
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6s0006_J_006-mulu-43
+    span:
+    - body
+    - 19348
+    - 19348
+  label: 三、地里遠近
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6s0006_J_006-mulu-44
+    span:
+    - body
+    - 19561
+    - 19561
+  label: 四、僧祗筭法
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6s0006_J_006-mulu-45
+    span:
+    - body
+    - 19747
+    - 19747
+  label: 大千品
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6s0006_J_006-mulu-46
+    span:
+    - body
+    - 19768
+    - 19768
+  label: 一、三千一剎
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6s0006_J_006-mulu-47
+    span:
+    - body
+    - 19943
+    - 19943
+  label: 二、上下天地
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6s0006_J_006-mulu-48
+    span:
+    - body
+    - 20090
+    - 20090
+  label: 三、華藏剎海
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6s0006_J_006-mulu-49
+    span:
+    - body
+    - 21208
+    - 21208
+  label: 四、娑婆可修
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6s0006_J_006-mulu-50
+    span:
+    - body
+    - 21682
+    - 21682
+  label: 五、地動因緣
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6s0006_J_006-mulu-51
+    span:
+    - body
+    - 21910
+    - 21910
+  label: 六、業障不雨
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6s0006_J_007-juan-start
+    span:
+    - body
+    - 0
+    - 24336
+  label: 大藏一覽第七卷
+  type: juan
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6s0006_J_007-mulu-1
+    span:
+    - body
+    - 18
+    - 18
+  label: 第六門
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6s0006_J_007-mulu-2
+    span:
+    - body
+    - 33
+    - 33
+  label: 四眾品
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6s0006_J_007-mulu-3
+    span:
+    - body
+    - 10028
+    - 10028
+  label: 入道品
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6s0006_J_007-mulu-4
+    span:
+    - body
+    - 13047
+    - 13047
+  label: 聲聞品
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6s0006_J_007-mulu-5
+    span:
+    - body
+    - 18480
+    - 18480
+  label: 緣覺品
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6s0006_J_007-mulu-6
+    span:
+    - body
+    - 19052
+    - 19052
+  label: 菩薩品
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6s0006_J_007-mulu-7
+    span:
+    - body
+    - 22533
+    - 22533
+  label: 等覺品
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6s0006_J_008-juan-start
+    span:
+    - body
+    - 0
+    - 12015
+  label: 大藏一覽第八卷
+  type: juan
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6s0006_J_008-mulu-1
+    span:
+    - body
+    - 19
+    - 19
+  label: 第七門
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6s0006_J_008-mulu-2
+    span:
+    - body
+    - 37
+    - 37
+  label: 法身品
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6s0006_J_008-mulu-3
+    span:
+    - body
+    - 7439
+    - 7439
+  label: 相好品
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6s0006_J_008-mulu-4
+    span:
+    - body
+    - 10586
+    - 10586
+  label: 神足品
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6s0006_J_008-mulu-5
+    span:
+    - body
+    - 11648
+    - 11648
+  label: 十號品
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6s0006_J_009-juan-start
+    span:
+    - body
+    - 0
+    - 19551
+  label: 大藏一覽卷第九
+  type: juan
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6s0006_J_009-mulu-1
+    span:
+    - body
+    - 20
+    - 20
+  label: 第八門
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6s0006_J_009-mulu-2
+    span:
+    - body
+    - 35
+    - 35
+  label: 教相品
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6s0006_J_009-mulu-3
+    span:
+    - body
+    - 12077
+    - 12077
+  label: 持誦品
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6s0006_J_009-mulu-4
+    span:
+    - body
+    - 17698
+    - 17698
+  label: 唐梵品
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6s0006_J_010-juan-start
+    span:
+    - body
+    - 0
+    - 28996
+  label: 大藏一覽卷第十
+  type: juan
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6s0006_J_010-mulu-1
+    span:
+    - body
+    - 30
+    - 30
+  label: 宗眼品
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6s0006_J_010-mulu-2
+    span:
+    - body
+    - 314
+    - 314
+  label: 正傳品
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6s0006_J_010-mulu-3
+    span:
+    - body
+    - 5350
+    - 5350
+  label: 旁出品
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6s0006_J_010-mulu-4
+    span:
+    - body
+    - 13394
+    - 13394
+  label: 分派品
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6s0006_J_010-mulu-5
+    span:
+    - body
+    - 13483
+    - 13483
+  label: 南嶽派
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6s0006_J_010-mulu-6
+    span:
+    - body
+    - 13489
+    - 13489
+  label: 南嶽懷讓禪師
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6s0006_J_010-mulu-7
+    span:
+    - body
+    - 13629
+    - 13629
+  label: 南嶽第一世
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6s0006_J_010-mulu-8
+    span:
+    - body
+    - 13771
+    - 13771
+  label: 南嶽第二世
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6s0006_J_010-mulu-9
+    span:
+    - body
+    - 16538
+    - 16538
+  label: 南嶽第三世
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6s0006_J_010-mulu-10
+    span:
+    - body
+    - 19054
+    - 19054
+  label: 南嶽第四世
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6s0006_J_010-mulu-11
+    span:
+    - body
+    - 20337
+    - 20337
+  label: 南嶽第五世
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6s0006_J_010-mulu-12
+    span:
+    - body
+    - 20667
+    - 20667
+  label: 南嶽第七世
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6s0006_J_010-mulu-13
+    span:
+    - body
+    - 20778
+    - 20778
+  label: 南嶽第十二世
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6s0006_J_010-mulu-14
+    span:
+    - body
+    - 20872
+    - 20872
+  label: 南嶽第十三世
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6s0006_J_010-mulu-15
+    span:
+    - body
+    - 21030
+    - 21030
+  label: 清原派
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6s0006_J_010-mulu-16
+    span:
+    - body
+    - 21036
+    - 21036
+  label: 吉州清原山行思禪師
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6s0006_J_010-mulu-17
+    span:
+    - body
+    - 21285
+    - 21285
+  label: 清原第一世
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6s0006_J_010-mulu-18
+    span:
+    - body
+    - 21396
+    - 21396
+  label: 清原第二世
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6s0006_J_010-mulu-19
+    span:
+    - body
+    - 21805
+    - 21805
+  label: 清原第三世
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6s0006_J_010-mulu-20
+    span:
+    - body
+    - 22625
+    - 22625
+  label: 清原第四世
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6s0006_J_010-mulu-21
+    span:
+    - body
+    - 24257
+    - 24257
+  label: 清原第五世
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6s0006_J_010-mulu-22
+    span:
+    - body
+    - 25774
+    - 25774
+  label: 清原第六世
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6s0006_J_010-mulu-23
+    span:
+    - body
+    - 27201
+    - 27201
+  label: 清原第七世
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6s0006_J_010-mulu-24
+    span:
+    - body
+    - 27715
+    - 27715
+  label: 清原第八世
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6s0006_J_010-mulu-25
+    span:
+    - body
+    - 27828
+    - 27828
+  label: 清原第九世
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6s0006_J_010-mulu-26
+    span:
+    - body
+    - 28005
+    - 28005
+  label: 清原第十世
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6s0006_J_010-mulu-27
+    span:
+    - body
+    - 28196
+    - 28196
+  label: 清原第十一世
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6s0006_J_010-mulu-28
+    span:
+    - body
+    - 28404
+    - 28404
+  label: 散聖品
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6s0006_J_010-mulu-29
+    span:
+    - body
+    - 28861
+    - 28861
+  label: 流通品
+  type: mulu
+  level: 1
+hash: sha256:7176b4c303252c81de8367953a039527e42614172b5b51f6ccea71e6dab2e2aa
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e

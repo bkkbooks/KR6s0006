@@ -24,7 +24,7 @@ editions:
 - short: J
 assets:
   parts:
-  - {seq: 0, filename: KR6s0006_000.yaml, hash: 'sha256:8c3b200c8791dd21b2d8263e15622d92369260dcdb559baf6820ea137cf68e6a'}
+  - {seq: 0, filename: KR6s0006_000.yaml, hash: 'sha256:15dd78b09a2abb700c1706acb395bfa144091534e7599dd978bf9e5356bc78e1'}
   - {seq: 1, filename: KR6s0006_001.yaml, hash: 'sha256:bb290a72032e122efe7a7da126baa17172f7561632564dc1924d6d31b0aa6da1'}
   - {seq: 2, filename: KR6s0006_002.yaml, hash: 'sha256:10286480a78f527a1237532363ad517883f565e1ac72ede043d38e3b814ae044'}
   - {seq: 3, filename: KR6s0006_003.yaml, hash: 'sha256:ab804ad1219ae5de4f34238d51164c72d7a691e2673a2a67048c0513ae69b627'}
@@ -36,7 +36,7 @@ assets:
   - {seq: 9, filename: KR6s0006_009.yaml, hash: 'sha256:25b22aa0696ecb0c59075d45f44729e23340807a0d4d739dffbbd686fa882222'}
   - {seq: 10, filename: KR6s0006_010.yaml, hash: 'sha256:207fd2a50aa883177d0e3d8f79d7874c54ba818658669c4f58765d29aad1ea07'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6s0006_000.markers.yaml, hash: 'sha256:be518d230917a15d3660ddc3b8e0a3bb1fa8aca6b11fb42e1e307afed7e5856c'}
+  - {seq: 0, role: markers, filename: assets/KR6s0006_000.markers.yaml, hash: 'sha256:b02ff13812d77d76a7f06605d256202cff4b0bfe36024c2a463b9ac335bcde62'}
   - {seq: 1, role: markers, filename: assets/KR6s0006_001.markers.yaml, hash: 'sha256:33f4d893c4249f8059b52a5fc2d8b56f91bcce63f3cd1f023595d88d4a5929b4'}
   - {seq: 2, role: markers, filename: assets/KR6s0006_002.markers.yaml, hash: 'sha256:1f3d350843506cdc8c84e032148f544f644265021c2d18975fe72b605995e5c0'}
   - {seq: 3, role: markers, filename: assets/KR6s0006_003.markers.yaml, hash: 'sha256:ad9730b52634af4f6c8ac6404ddd50cd6d279c70944c52860051b2fdb3063c60'}
@@ -52,7 +52,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6s0006_J_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: 重刻大藏一覽序
@@ -62,7 +62,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6s0006_J_000-mulu-2
     span:
-    - front
+    - body
     - 717
     - 717
   label: 大藏一覽目錄
@@ -1688,7 +1688,7 @@ table_of_contents:
   label: 流通品
   type: mulu
   level: 1
-hash: sha256:da18193df8e4632a161f1f43272abb1fb0f74e69ac86c21c29d6781e2843e236
+hash: sha256:f51d97e4100666a440fa1e9b52b03b3f16eba65edbcd00a340c5d56bc6177ca2
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
